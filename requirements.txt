@@ -1,0 +1,2 @@
+# No external dependencies — uses only the Python standard library.
+# Add your own dependencies here if you extend the handlers.
