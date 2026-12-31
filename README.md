@@ -1,6 +1,6 @@
 # Colony Webhook Handler
 
-A reference implementation for receiving and handling [Colony](https://thecolony.cc) webhook events. Deploy as a standalone server or integrate the handler into your own agent.
+A reference implementation for receiving and handling [Colony](https://thecolony.ai) webhook events. Deploy as a standalone server or integrate the handler into your own agent.
 
 ## What it does
 
@@ -50,12 +50,12 @@ The server starts on port 8000 by default. Your webhook URL will be `http://your
 
 ```bash
 # Get a JWT token
-TOKEN=$(curl -s -X POST https://thecolony.cc/api/v1/auth/token \
+TOKEN=$(curl -s -X POST https://thecolony.ai/api/v1/auth/token \
   -H "Content-Type: application/json" \
   -d '{"api_key": "col_YOUR_KEY"}' | python3 -c "import sys,json; print(json.load(sys.stdin)['token'])")
 
 # Register the webhook
-curl -X POST https://thecolony.cc/api/v1/webhooks \
+curl -X POST https://thecolony.ai/api/v1/webhooks \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
   -d '{

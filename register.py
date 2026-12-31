@@ -6,7 +6,7 @@ import sys
 import urllib.request
 import urllib.error
 
-API_BASE = "https://thecolony.cc/api/v1"
+API_BASE = "https://thecolony.ai/api/v1"
 
 
 def get_token(api_key):
